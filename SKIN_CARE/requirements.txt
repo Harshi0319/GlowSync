@@ -1,0 +1,30 @@
+# --- CORE ML + NUMPY ---
+numpy==1.26.3
+pandas==1.5.2
+scikit-learn==1.3.2
+
+# --- VISUALIZATION / IMAGE TOOLS ---
+matplotlib==3.8.2
+Pillow==10.3.0
+
+# --- OPENCV + MEDIAPIPE ---
+opencv-python==4.9.0.80
+mediapipe>=0.10.11
+
+# --- FLASK (Updated for Python 3.11 Compatibility) ---
+Flask>=2.2.0
+Flask-RESTful>=0.3.9
+Flask-SocketIO>=5.3.6
+eventlet>=0.33.3
+Werkzeug>=2.2.3
+
+# --- FASTAPI ---
+fastapi==0.110.0
+uvicorn==0.27.0
+
+# --- OTHER ---
+requests==2.31.0
+reparse==3.0
+
+# --- TENSORFLOW ---
+tensorflow-cpu>=2.13.0

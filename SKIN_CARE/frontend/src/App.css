@@ -1,0 +1,71 @@
+/* --- GlowSync Modern Aesthetic --- */
+:root {
+  --glow-lavender: #a29bfe;
+  --glow-deep: #6c5ce7;
+  --glow-slate: #2d3436;
+  --glow-pearl: #fdfbfb;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--glow-pearl);
+  color: var(--glow-slate);
+}
+
+.navbar {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+}
+
+.navbar a {
+  color: var(--glow-slate);
+  font-weight: 600;
+  margin: 0 15px;
+}
+
+.homepage-container {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.homepage-container h1 {
+  font-size: 3.5rem;
+  background: linear-gradient(to right, var(--glow-deep), var(--glow-lavender));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+}
+
+.imageInput-container button, .Form-container button {
+  background-color: var(--glow-deep);
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.imageInput-container button:hover, .Form-container button:hover {
+  transform: scale(1.05);
+  background-color: var(--glow-lavender);
+}
+
+.Form-container {
+  padding: 40px;
+  max-width: 550px;
+  margin: 50px auto;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.05);
+}
